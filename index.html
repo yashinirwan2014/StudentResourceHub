@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudentResourceHub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>StudentResourceHub</h1><p>Organise useful learning links in one place.</p></header>
+<main>
+<section class="filters">
+<label>Search <input id="search" type="search" placeholder="Search title or topic"></label>
+<label>Subject <select id="subject"><option value="">All subjects</option></select></label>
+<label>Type <select id="type"><option value="">All types</option></select></label>
+<label><input id="saved" type="checkbox"> Bookmarks only</label>
+</section>
+<p id="count" aria-live="polite"></p>
+<section id="cards" class="cards" aria-live="polite"></section>
+</main>
+<footer>Sample catalogue. Check destinations before relying on them.</footer>
+<script src="app.js"></script>
+</body>
+</html>
