@@ -1,14 +1,16 @@
 # StudentResourceHub
 
-StudentResourceHub is a small website that collects useful study links.
+StudentResourceHub contains simple study-resource pages made with basic HTML.
 
-The website has two pages:
+## Static website
 
 1. `index.html` is the home page.
 2. `resources.html` contains a table of learning resources.
 
-It uses basic HTML tags such as headings, paragraphs, bold and italic text, lists, links, tables and forms.
+The pages use basic HTML elements such as headings, paragraphs, lists, links, tables and forms. They contain no JavaScript and can be opened directly in a browser or hosted with GitHub Pages.
 
-There is no JavaScript, database, login system or bookmark feature. The pages are static HTML pages.
+## Audio to MP3 converter
 
-Open `index.html` in a web browser to view the project.
+The `audio-converter/` folder contains a separate small website. It accepts audio files uploaded by the user and converts them to MP3 at 320 kbps using Python, Flask and FFmpeg. It does not download or extract audio from YouTube.
+
+This converter needs a Python web server and FFmpeg, so it cannot run on GitHub Pages. See `audio-converter/README.md` for local setup and deployment instructions.
