@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Audio to MP3 Converter</title>
+</head>
+<body>
+<center>
+<h1>Audio to MP3 Converter</h1>
+<p>Convert an audio file into a 320 kbps MP3 file.</p>
+</center>
+<hr>
+<h2>Choose an audio file</h2>
+{% with messages = get_flashed_messages() %}
+{% if messages %}
+<ul>
+{% for message in messages %}
+<li>{{ message }}</li>
+{% endfor %}
+</ul>
+{% endfor %}
+{% endwith %}
+<form method="post" enctype="multipart/form-data">
+<p><input type="file" name="audio_file" accept="audio/*" required></p>
+<p><input type="submit" value="Convert to MP3 320 kbps"></p>
+</form>
+<hr>
+<h2>How to use</h2>
+<ol>
+<li>Select an audio file from your device.</li>
+<li>Press the convert button.</li>
+<li>Wait for the MP3 file to download.</li>
+</ol>
+<p>Maximum file size: 50 MB.</p>
+<p>Supported formats include MP3, WAV, M4A, AAC, FLAC, OGG, OPUS, WMA and WEBM.</p>
+<hr>
+<h2>Important</h2>
+<p>Only upload audio that you created, own, or have permission to convert. This website does not download or extract audio from YouTube.</p>
+<p>Conversion to 320 kbps does not improve the quality of an audio file that was already recorded or compressed at a lower quality.</p>
+</body>
+</html>
